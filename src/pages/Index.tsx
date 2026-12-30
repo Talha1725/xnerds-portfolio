@@ -112,7 +112,7 @@ function ProjectMarquee() {
 
 const mosaic = [
   { project: byTitle("OpenReal"), pos: "left-0 top-[4%] w-[60%]", d: 380 },
-  { project: byTitle("SmartBite"), pos: "right-0 top-0 w-[56%]", d: 480 },
+  { project: byTitle("NexCore VPS"), pos: "right-0 top-0 w-[56%]", d: 480 },
   { project: byTitle("AdGPT"), pos: "left-[16%] top-[40%] w-[70%]", d: 600 },
 ];
 
