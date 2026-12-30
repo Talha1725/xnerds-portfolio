@@ -1,5 +1,5 @@
 
-export type Sector = "Trading & fintech" | "Prop firms" | "AI products" | "Business platforms";
+export type Sector = "Trading & fintech" | "Prop firms" | "AI products" | "SaaS & custom software";
 
 export interface Project {
     title: string;

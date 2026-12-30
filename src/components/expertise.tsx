@@ -15,19 +15,86 @@ type Capability = { title: string; body: string; proof: string[] };
 /** Every capability names shipped projects that prove it; nothing here without a project behind it. */
 export const expertise: { group: string; intro: string; items: Capability[] }[] = [
   {
-    group: "Trading & fintech",
-    intro: "Most of our recent work runs where money moves: trading desks, prop firms, brokers and signal services.",
+    group: "AI products",
+    intro: "AI that does a job inside the product, from answering customers to producing a finished ad campaign.",
     items: [
       {
-        title: "Expert Advisors for MetaTrader",
-        body: "MQL5 EAs with risk rules enforced in code: daily loss stops, volatility-based sizing, volume targets and same-day exits, validated in the MT5 Strategy Tester.",
-        proof: ["LotBot", "Profit EA"],
+        title: "AI assistants & bots",
+        body: "Assistants that answer customers, guide sales replies inside Telegram, deliver trade signals or support daily practice.",
+        proof: ["LeadSync CRM", "Quran AI", "FXEE"],
       },
       {
-        title: "Copy trading & risk engines",
-        body: "One strategy distributed across dozens of accounts, with every trade sized against each account's own drawdown and firm rules.",
-        proof: ["Forex Trade Automation"],
+        title: "Generative content",
+        body: "Turning a URL or a set of sources into finished output: ad campaigns, UGC video and editable review drafts.",
+        proof: ["AdGPT", "PropFirm Reviews"],
       },
+      {
+        title: "Machine learning models",
+        body: "Models trained and run in production, such as a dedicated model for each of roughly 13,000 stocks, scored on fresh market data after every close.",
+        proof: ["NewBieTrade AI", "Cockpit"],
+      },
+      {
+        title: "Voice AI",
+        body: "Real-time voice conversations with streaming speech-to-text, and spoken cues inside working tools.",
+        proof: ["AI Voice Assistant", "Chart Guardian"],
+      },
+    ],
+  },
+  {
+    group: "SaaS & custom software",
+    intro: "The parts every serious product needs and many teams get wrong: money, identity, live data and scale.",
+    items: [
+      {
+        title: "Marketplaces & multi-role SaaS",
+        body: "Products with several sides to them: customers, partners, staff and admins, each with their own portal and permissions.",
+        proof: ["SmartBite", "TrainHub", "OpenReal", "PropFirm Labs"],
+      },
+      {
+        title: "CRM & business systems",
+        body: "Software shaped around how a team works: sales pipelines, client portals, bookings, invoicing, point of sale and stock.",
+        proof: ["LeadSync CRM", "Headwater Production", "Smart POS Pro"],
+      },
+      {
+        title: "Payments & subscriptions",
+        body: "Stripe billing, memberships and paid tiers, plus referral and affiliate programs, wired into the product rather than bolted on.",
+        proof: ["BudSignal", "Headwater Production", "TrainHub", "NexCore VPS"],
+      },
+      {
+        title: "Data pipelines & automation",
+        body: "Scraping, scheduled jobs, background queues and sync with tools like Google Sheets, running unattended in production.",
+        proof: ["PropFirm Reviews", "NewBieTrade AI", "LeadSync CRM", "OpenReal"],
+      },
+      {
+        title: "KYC, compliance & security",
+        body: "Individual KYC and company KYB with Sumsub, two-factor authentication, role-based access, audit logs and tenant-isolated data.",
+        proof: ["BlueRock Markets", "OpenReal", "Calvoro Funding", "LV8"],
+      },
+      {
+        title: "Healthcare software",
+        body: "Patient records, appointments and medical documents in one secure system, with AI-powered document search.",
+        proof: ["LV8"],
+      },
+      {
+        title: "Real-time systems",
+        body: "Live market feeds, streaming updates and in-app chat over WebSockets, server-sent events and WebRTC.",
+        proof: ["TradeMate", "Sentinel", "Chart Guardian", "Cockpit"],
+      },
+      {
+        title: "Multilingual products",
+        body: "Interfaces built for more than English, including right-to-left Arabic and Cantonese for Hong Kong.",
+        proof: ["SmartBite", "Cockpit", "NewBieTrade AI"],
+      },
+      {
+        title: "Tokenised assets & Web3",
+        body: "Issuing, investing in and transferring tokenised real-world assets, and on-chain marketplaces for AI and human work.",
+        proof: ["OpenReal", "ACTFlow"],
+      },
+    ],
+  },
+  {
+    group: "Trading & fintech",
+    intro: "A specialism with years of shipped work behind it: trading desks, prop firms, brokers and signal services.",
+    items: [
       {
         title: "Prop firm platforms",
         body: "Evaluation challenges, phase rules, funded accounts and payouts across MetaTrader, MatchTrader and TradeLocker, plus discovery and review sites for the industry.",
@@ -44,87 +111,43 @@ export const expertise: { group: string; intro: string; items: Capability[] }[] 
         proof: ["BudSignal", "Sentinel", "NewBieTrade AI", "Cockpit"],
       },
       {
+        title: "Expert Advisors for MetaTrader",
+        body: "MQL5 EAs with risk rules enforced in code: daily loss stops, volatility-based sizing, volume targets and same-day exits, validated in the MT5 Strategy Tester.",
+        proof: ["LotBot", "Profit EA"],
+      },
+      {
+        title: "Copy trading & risk engines",
+        body: "One strategy distributed across dozens of accounts, with every trade sized against each account's own drawdown and firm rules.",
+        proof: ["Forex Trade Automation"],
+      },
+      {
         title: "Strategy & discipline tools",
         body: "Turning a trader's written strategy into a monitored plan that flags rule breaks on live charts.",
         proof: ["Chart Guardian"],
       },
     ],
   },
-  {
-    group: "AI",
-    intro: "AI that does a job inside the product, from answering customers to picking trades.",
-    items: [
-      {
-        title: "AI assistants & bots",
-        body: "Assistants that answer customers, guide sales replies inside Telegram, deliver trade signals or support daily practice.",
-        proof: ["FXEE", "LeadSync CRM", "Quran AI"],
-      },
-      {
-        title: "Voice AI",
-        body: "Real-time voice conversations with streaming speech-to-text, and spoken cues inside working tools.",
-        proof: ["AI Voice Assistant", "Chart Guardian"],
-      },
-      {
-        title: "Machine learning models",
-        body: "Models trained and run in production, such as a dedicated model for each of roughly 13,000 stocks, scored on fresh market data after every close.",
-        proof: ["NewBieTrade AI", "Cockpit"],
-      },
-      {
-        title: "Generative content",
-        body: "Turning a URL or a set of sources into finished output: ad campaigns, UGC video and editable review drafts.",
-        proof: ["AdGPT", "PropFirm Reviews"],
-      },
-    ],
-  },
-  {
-    group: "Platforms & infrastructure",
-    intro: "The parts every serious product needs and many teams get wrong: money, identity, live data and scale.",
-    items: [
-      {
-        title: "Payments & subscriptions",
-        body: "Stripe billing, memberships and paid tiers, plus referral and affiliate programs, wired into the product rather than bolted on.",
-        proof: ["BudSignal", "Headwater Production", "TrainHub", "NexCore VPS"],
-      },
-      {
-        title: "KYC, compliance & security",
-        body: "Individual KYC and company KYB with Sumsub, two-factor authentication, role-based access, audit logs and tenant-isolated data.",
-        proof: ["BlueRock Markets", "OpenReal", "Calvoro Funding", "LV8"],
-      },
-      {
-        title: "Real-time systems",
-        body: "Live market feeds, streaming updates and in-app chat over WebSockets, server-sent events and WebRTC.",
-        proof: ["TradeMate", "Sentinel", "Chart Guardian", "Cockpit"],
-      },
-      {
-        title: "Marketplaces & multi-role SaaS",
-        body: "Products with several sides to them: customers, partners, staff and admins, each with their own portal and permissions.",
-        proof: ["PropFirm Labs", "SmartBite", "Headwater Production", "TrainHub"],
-      },
-      {
-        title: "Multilingual products",
-        body: "Interfaces built for more than English, including right-to-left Arabic and Cantonese for Hong Kong.",
-        proof: ["SmartBite", "Cockpit", "NewBieTrade AI"],
-      },
-      {
-        title: "Data pipelines & automation",
-        body: "Scraping, scheduled jobs, background queues and sync with tools like Google Sheets, running unattended in production.",
-        proof: ["PropFirm Reviews", "NewBieTrade AI", "LeadSync CRM", "OpenReal"],
-      },
-      {
-        title: "Tokenised assets & Web3",
-        body: "Issuing, investing in and transferring tokenised real-world assets, and on-chain marketplaces for AI and human work.",
-        proof: ["OpenReal", "ACTFlow"],
-      },
-      {
-        title: "Healthcare software",
-        body: "Patient records, appointments and medical documents in one secure system, with AI-powered document search.",
-        proof: ["LV8"],
-      },
-    ],
-  },
 ];
 
 export const integrations = [
+  "OpenAI",
+  "Google Vertex AI",
+  "Deepgram",
+  "Python",
+  "FastAPI",
+  "NestJS",
+  "Prisma",
+  "Supabase",
+  "Redis",
+  "Vue",
+  "Stripe",
+  "Sumsub KYC",
+  "Telegram bots",
+  "AWS",
+  "Docker",
+  "Contabo",
+  "Playwright",
+  "Vitest",
   "MetaTrader 4/5",
   "MQL5",
   "MatchTrader",
@@ -133,24 +156,6 @@ export const integrations = [
   "Binance API",
   "Synth API",
   "Hyblock API",
-  "Telegram bots",
-  "OpenAI",
-  "Deepgram",
-  "Google Vertex AI",
-  "Stripe",
-  "Sumsub KYC",
-  "AWS",
-  "Contabo",
-  "Docker",
-  "Redis",
-  "Supabase",
-  "Prisma",
-  "NestJS",
-  "FastAPI",
-  "Python",
-  "Vue",
-  "Playwright",
-  "Vitest",
 ];
 
 function ProofLinks({ names }: { names: string[] }) {
@@ -191,18 +196,18 @@ function ProofLinks({ names }: { names: string[] }) {
   );
 }
 
-/** Rows shown per group on the homepage; trading is the signature depth and stays complete. */
-const HOME_ROWS = 3;
+/** Rows shown per group on the homepage, in group order: AI and SaaS lead, trading is summarised. The full list is on /services. */
+const HOME_ROWS = [4, 4, 3];
 
 export function Expertise({ full = false }: { full?: boolean }) {
   const groups = full
     ? expertise
-    : expertise.map((g, i) => (i === 0 ? g : { ...g, items: g.items.slice(0, HOME_ROWS) }));
+    : expertise.map((g, i) => ({ ...g, items: g.items.slice(0, HOME_ROWS[i]) }));
   return (
     <section id={full ? "capabilities" : undefined} className="scroll-mt-20 border-t border-ink-line py-28 md:py-36">
       <Container>
         <Reveal className="max-w-3xl">
-          <SectionTitle>Where we go deepest</SectionTitle>
+          <SectionTitle>What we build</SectionTitle>
           <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-fg-muted">
             Anyone can list technologies. Every line below links to something we shipped.
           </p>

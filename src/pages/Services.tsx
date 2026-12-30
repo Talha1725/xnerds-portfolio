@@ -19,10 +19,28 @@ const byTitle = (t: string) => projects.find((p) => p.title === t)!;
 
 const detail = [
   {
+    title: "AI assistants & bots",
+    body: "Assistants that do a job inside the product: answering customers, guiding sales replies in Telegram, holding voice conversations and delivering trade signals.",
+    covers: ["Chat & support assistants", "Voice AI", "Telegram bots", "Trading assistants"],
+    work: ["LeadSync CRM", "AI Voice Assistant", "Quran AI", "FXEE"].map(byTitle),
+  },
+  {
+    title: "AI & data",
+    body: "Generative AI, machine learning, analytics and dashboards built into your product rather than bolted on.",
+    covers: ["Generative AI", "Machine learning", "Data visualization", "Predictive analytics"],
+    work: ["AdGPT", "Cockpit", "NewBieTrade AI", "SmartBite"].map(byTitle),
+  },
+  {
+    title: "SaaS development",
+    body: "Multi-tenant products built to sell and scale: accounts and roles, subscriptions and billing, admin panels, customer portals and the dashboards behind them.",
+    covers: ["Multi-tenant platforms", "Subscriptions & billing", "Admin panels & customer portals", "MVP to production"],
+    work: ["OpenReal", "SmartBite", "TrainHub", "NexCore VPS"].map(byTitle),
+  },
+  {
     title: "Custom software",
     body: "Web applications, APIs, and integrations with the systems you already run. We build the product end to end, from the data model to the interface.",
     covers: ["Web applications", "API development", "System integration"],
-    work: ["OpenReal", "BlueRock Markets", "ACTFlow", "Headwater Production"].map(byTitle),
+    work: ["Headwater Production", "LV8", "OpenReal", "BlueRock Markets"].map(byTitle),
   },
   {
     title: "Mobile apps",
@@ -43,22 +61,10 @@ const detail = [
     work: ["NexCore VPS", "OpenReal", "BlueRock Markets", "URFX"].map(byTitle),
   },
   {
-    title: "AI & data",
-    body: "Machine learning, analytics and dashboards built into your product rather than bolted on.",
-    covers: ["Machine learning", "Data visualization", "Predictive analytics"],
-    work: ["NewBieTrade AI", "AdGPT", "FXEE", "BudSignal"].map(byTitle),
-  },
-  {
     title: "Trading systems & automation",
     body: "Expert Advisors for MetaTrader with risk rules enforced in code, copy trading across many accounts, prop firm and brokerage platforms, and signal engines on live market data.",
     covers: ["MQL5 Expert Advisors", "Copy trading & risk engines", "Prop firm & brokerage platforms", "Signals & alerts"],
     work: ["LotBot", "Forex Trade Automation", "Calvoro Funding", "BlueRock Markets", "BudSignal"].map(byTitle),
-  },
-  {
-    title: "AI assistants & bots",
-    body: "Assistants that do a job inside the product: answering customers, guiding sales replies in Telegram, holding voice conversations and delivering trade signals.",
-    covers: ["Chat & support assistants", "Voice AI", "Telegram bots", "Trading assistants"],
-    work: ["BasedAgent", "AI Voice Assistant", "LeadSync CRM", "FXEE"].map(byTitle),
   },
   {
     title: "Staff augmentation",

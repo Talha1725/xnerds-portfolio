@@ -2,7 +2,7 @@ import { type CSSProperties, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { Project } from "@/utils/type";
 import { Link } from "react-router-dom";
-import { caseStudyPath, projects } from "@/utils/data";
+import { caseStudyPath } from "@/utils/data";
 import { EMAIL, EMAIL_URL, WHATSAPP_URL, hostOf } from "@/lib/contact";
 import { useReveal } from "@/hooks/use-reveal";
 import { cn } from "@/lib/utils";
@@ -285,14 +285,13 @@ export function Engagement() {
 /* ---------- record ---------- */
 
 export function Record() {
-  const tradingCount = projects.filter((p) => p.sector === "Trading & fintech" || p.sector === "Prop firms").length;
   return (
     <section className="border-t border-ink-line py-28 md:py-40">
       <div className="mx-auto max-w-[1240px] px-5 md:px-8">
         <Reveal>
           <p className="max-w-[22ch] text-[clamp(1.9rem,4.4vw,3.6rem)] font-medium leading-[1.08] tracking-[-0.035em] text-fg-faint sm:max-w-[28ch]">
-            <span className="text-fg">70+ projects</span> for <span className="text-fg">50+ clients</span>, including{" "}
-            <span className="text-fg">{tradingCount} trading, prop firm and brokerage systems</span>, built by engineers
+            <span className="text-fg">70+ projects</span> for <span className="text-fg">50+ clients</span>, from{" "}
+            <span className="text-fg">AI products and SaaS platforms</span> to custom software and trading systems, built by engineers
             with <span className="text-fg">7+ years</span> of experience.
           </p>
         </Reveal>
