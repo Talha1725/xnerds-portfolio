@@ -12,6 +12,8 @@ export interface Project {
     category: string;
     /** Public URL; empty for private deployments. */
     url: string;
+    /** The product's public site has been taken down (as opposed to a private deployment). */
+    offline?: boolean;
     sector?: Sector;
   }
   

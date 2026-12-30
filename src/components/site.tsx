@@ -48,7 +48,7 @@ export function BrowserFrame({
   /** How wide the frame renders, so the browser picks the smallest screenshot that stays sharp. */
   sizes?: string;
 }) {
-  const host = hostOf(project.url) || "private deployment";
+  const host = hostOf(project.url) || (project.offline ? "no longer online" : "private deployment");
   const srcSet = project.image ? responsiveSrcSet(project.image) : undefined;
   const body = project.image ? (
     <img
@@ -218,7 +218,7 @@ export function ProjectMeta({ project, large = false }: { project: Project; larg
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden />
           </a>
         ) : (
-          <p className="text-[14px] text-fg-faint">Private client deployment</p>
+          <p className="text-[14px] text-fg-faint">{project.offline ? "No longer online" : "Private client deployment"}</p>
         )}
       </div>
     </div>

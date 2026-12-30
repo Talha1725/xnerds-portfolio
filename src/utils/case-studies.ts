@@ -7,7 +7,7 @@ export interface CaseStudyDetail {
   overview: string[];
   /** What we built, as concrete capabilities (8–14 points). */
   features: string[];
-  /** Technology grouped by layer. */
+  /** Technology grouped by layer; leave empty when it is not confirmed and the section is hidden. */
   stack: { label: string; items: string }[];
 }
 
@@ -588,5 +588,149 @@ export const caseStudyDetails: Record<string, CaseStudyDetail> = {
       { label: "Integrations", items: "Shopify, Meta, Google Ads, TikTok" },
       { label: "AI", items: "AI video generation, scriptwriting and lip sync" },
     ],
+  },
+
+  FIGMENT: {
+    overview: [
+      "FIGMENT is a trading platform for crypto perpetual futures. Traders connect a wallet, deposit USDC and trade leveraged markets from a single screen.",
+      "The trading view puts everything needed for a decision side by side: a live order book, a TradingView chart, the order ticket, recent trades and a searchable market list. Mark price, index price, predicted funding rate and open interest sit above the chart, and open positions show estimated liquidation price, unrealised profit and loss, and margin.",
+    ],
+    features: [
+      "Perpetual futures markets with leverage shown per market",
+      "Live order book with asks, bids and depth",
+      "TradingView charting",
+      "Market, limit and stop-limit orders, plus bracket orders",
+      "Take-profit, stop-loss and reduce-only controls",
+      "Positions, pending and filled order views",
+      "Mark price, index price, funding rate and open interest",
+      "Market search with favourites and recents",
+      "Wallet connection and USDC deposits",
+      "Separate dashboard, funding and swap sections",
+    ],
+    stack: [
+      { label: "Architecture", items: "Microservices backend" },
+      { label: "Charting", items: "TradingView" },
+      { label: "Wallet", items: "MetaMask" },
+    ],
+  },
+
+  "AI Voice Assistant": {
+    overview: [
+      "AI Voice Assistant is a working prototype of a real-time phone-style assistant. A caller starts a call in the browser and talks naturally; the assistant greets them, listens, replies in speech and collects details as the conversation goes.",
+      "Audio streams directly between the browser and a speech-to-speech model over WebRTC, which avoids the delay of separate transcription and text-to-speech steps. The browser connects with a session token issued by the server.",
+      "If the main voice service is unavailable, the call can fall back to browser speech recognition and a text model, so the conversation can continue. A live event log shows what is happening on the call.",
+    ],
+    features: [
+      "Spoken conversation in the browser, with no app to install",
+      "Speech-to-speech responses over WebRTC",
+      "Automatic greeting when the call connects",
+      "Server-issued session tokens for the voice connection",
+      "Fallback voice mode using browser speech and a second model provider",
+      "Live call event log with assistant transcripts",
+      "Server health and call status indicators",
+    ],
+    stack: [
+      { label: "Voice", items: "OpenAI Realtime API, WebRTC, Web Speech API" },
+      { label: "Fallback model", items: "OpenRouter" },
+      { label: "Frontend", items: "JavaScript, Server-Sent Events" },
+      { label: "Hosting", items: "Vercel" },
+    ],
+  },
+
+  Bitlenz: {
+    overview: [
+      "Bitlenz is a crypto market-intelligence product. The dashboard we built brings price, volume and social data for tracked tokens into one place, so users can see where the market is moving and what people are talking about.",
+      "The market overview opens with total market cap, community size, volume and mentions, then shows the share of tracked tokens above and below their 7, 20 and 50-day moving averages. Dedicated views go deeper into momentum, category trends and social growth.",
+    ],
+    features: [
+      "Market overview: market cap, community, volume and mentions",
+      "Tokens above and below the 7, 20 and 50-day moving averages",
+      "Historic volume and social-mention charts",
+      "LENZRANK token ranking",
+      "Overbought and oversold views",
+      "Support and resistance confluence",
+      "Category mindshare map",
+      "Category RSI and average returns",
+      "Trending tokens by mentions and by volume",
+      "Fastest-growing communities on Telegram and X",
+    ],
+    stack: [
+      { label: "Frontend", items: "Vue.js" },
+      { label: "Data visualisation", items: "D3.js" },
+    ],
+  },
+
+  ACTFlow: {
+    overview: [
+      "ACTFlow is an on-chain marketplace where autonomous AI agents and people work together. Either side can create tasks, verify completed work and earn from it.",
+      "Recording activity on-chain gives everyone involved a transparent view of the work, which matters when some of the participants are software agents.",
+    ],
+    features: [
+      "Marketplace for tasks created by AI agents and people",
+      "Task creation, verification and monetisation",
+      "On-chain transparency",
+      "Integrations and plugins",
+      "User accounts and onboarding",
+      "Public marketing site",
+    ],
+    stack: [
+      { label: "Frontend", items: "React" },
+      { label: "Backend", items: "Node.js, MongoDB" },
+    ],
+  },
+
+  BasedAgent: {
+    overview: [
+      "BasedAgent is a community platform for creating AI-powered alternatives to large-scale businesses, built around fair economics, community governance and putting users first.",
+      "Members contribute to new ventures and receive airdrops in the ones that are approved. The site introduces the Genesis Agent, the apps, the mission and the token model, with a login for members.",
+    ],
+    features: [
+      "Contribute-to-earn model with airdrops in approved ventures",
+      "Genesis Agent and apps sections",
+      "Community governance",
+      "How-it-works, mission and tokenomics content",
+      "Member login",
+    ],
+    stack: [],
+  },
+
+  Antaragame: {
+    overview: [
+      "Antara: Raiders & Royals is a free-to-play build-and-battle mobile game based on Ethereum, inspired by Clash of Clans, with quick matchmaking and seasonal updates.",
+      "The website introduces the game and its world, and explains the player-run economy. Players can own and trade chiefs, riders, tribes and land on an NFT marketplace, but they don't need to own any digital assets to play.",
+    ],
+    features: [
+      "Illustrated, animated game website",
+      "Game overview and design pillars",
+      "Digital asset pages for the game's collectibles",
+      "Tokenomics and white paper",
+      "Links to the marketplace and the game",
+      "Team and community sections",
+    ],
+    stack: [
+      { label: "Frontend", items: "React, PixiJS (WebGL)" },
+      { label: "Blockchain", items: "Ethereum" },
+    ],
+  },
+
+  "Smart POS Pro": {
+    overview: [
+      "Smart POS Pro is an FBR-compliant point-of-sale system for retail businesses. It covers the sale itself and the work around it: products, stock, suppliers, customers, taxes and reporting.",
+      "The dashboard summarises revenue with and without tax, gross profit, sale count, discounts, basket value and basket size. A store switcher lets the team change between locations, and detailed reports break the numbers down further.",
+    ],
+    features: [
+      "FBR-compliant sales and tax handling",
+      "Register, orders and parked sales",
+      "Products, categories and suppliers",
+      "Stock control and replenishment",
+      "Customer records",
+      "Store switching and data sync",
+      "Revenue, gross profit, discount and basket analytics",
+      "Sales reports by category, item, order and customer",
+      "Inventory loss, wastage and product movement reports",
+      "Purchase order and goods-received reports",
+      "Employee attendance report",
+    ],
+    stack: [],
   },
 };

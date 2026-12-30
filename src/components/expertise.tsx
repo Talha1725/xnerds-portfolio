@@ -57,7 +57,7 @@ export const expertise: { group: string; intro: string; items: Capability[] }[] 
       {
         title: "AI assistants & bots",
         body: "Assistants that answer customers, guide sales replies inside Telegram, deliver trade signals or support daily practice.",
-        proof: ["BasedAgent", "FXEE", "LeadSync CRM", "Quran AI"],
+        proof: ["FXEE", "LeadSync CRM", "Quran AI"],
       },
       {
         title: "Voice AI",

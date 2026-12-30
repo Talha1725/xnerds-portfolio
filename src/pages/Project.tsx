@@ -106,7 +106,7 @@ function CaseStudy({ slug }: { slug: string }) {
                 <p className={`${detail || features.length ? "mt-10" : ""} max-w-[62ch] text-[17px] leading-relaxed text-fg-muted`}>
                   {p.title} is part of our{" "}
                   <Link to={`/services#${service.id}`} className="text-fg underline decoration-white/20 hover:decoration-white/60">
-                    {service.name.toLowerCase()}
+                    {service.name.startsWith("AI") ? service.name : service.name.toLowerCase()}
                   </Link>{" "}
                   work. See the{" "}
                   <Link to="/portfolio" className="text-fg underline decoration-white/20 hover:decoration-white/60">
@@ -148,7 +148,7 @@ function CaseStudy({ slug }: { slug: string }) {
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
                     </a>
                   ) : (
-                    "Private client deployment"
+                    p.offline ? "No longer online" : "Private client deployment"
                   )}
                 </dd>
               </div>
@@ -160,6 +160,7 @@ function CaseStudy({ slug }: { slug: string }) {
               <div className="lg:col-span-7">
                 <FeatureList title="What we built" items={features} />
               </div>
+              {detail.stack.length > 0 && (
               <div className="lg:col-span-5">
                 <h2 className={h2}>Technology</h2>
                 <dl className="mt-6 space-y-6">
@@ -171,6 +172,7 @@ function CaseStudy({ slug }: { slug: string }) {
                   ))}
                 </dl>
               </div>
+              )}
             </div>
           )}
         </Container>
