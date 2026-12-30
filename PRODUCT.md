@@ -20,6 +20,8 @@ The marketing site for xNerds Solutions, a software and AI company based in Laho
 
 A small senior team (7+ years of individual experience) that has shipped live products across AI, fintech, analytics, process automation and gaming, and can work either as the full build team or as embedded engineers.
 
+Emphasis (user decision, December 2026): lead with AI, SaaS and custom software in the hero, project order, services and SEO. Trading and prop firm work is a large part of the portfolio and is never removed, but it comes after the others.
+
 ## Operating Context
 
 Visitors arrive from referrals, LinkedIn and outreach, and check the portfolio and the live product URLs before getting in touch. The site is usually opened on a desktop during vendor evaluation, and on a phone when someone forwards the link.
@@ -45,7 +47,7 @@ Confirmed facts:
 - xNerds was founded in 2023, and the team has 7+ years of experience.
 - 50+ clients, 70+ projects.
 
-Shipped work: 32 projects in `src/utils/data.ts`, sourced from the user's project sheet ("Projects Details - Sheet1.csv", November 2026) plus the five original portfolio entries (ACTFlow, Antaragame, Bitlenz, BasedAgent, Smart POS Pro). The sectors are Trading & fintech, Prop firms, AI products and Business platforms. Screenshots in `public/work/*.webp` were captured from the live sites. Projects without a clean public capture (private builds, login-only apps, sites that didn't load) show a nameplate tile, never a fake UI. The sheet's first column names team members and is not published. "Customer Support Console" is left out because the sheet only has Loom links for it.
+Shipped work: 32 projects in `src/utils/data.ts`, sourced from the user's project sheet ("Projects Details - Sheet1.csv", November 2026) plus the five original portfolio entries (ACTFlow, Antaragame, Bitlenz, BasedAgent, Smart POS Pro). The sectors are AI products, SaaS & custom software, Trading & fintech and Prop firms. Screenshots in `public/work/*.webp` were captured from the live sites. Projects without a clean public capture (private builds, login-only apps, sites that didn't load) show a nameplate tile, never a fake UI. The sheet's first column names team members and is not published. "Customer Support Console" is left out because the sheet only has Loom links for it.
 
 Engagement facts confirmed by the user (November 2026):
 - Reply time: within 6 hours.

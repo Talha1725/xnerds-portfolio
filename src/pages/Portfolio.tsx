@@ -6,7 +6,7 @@ import type { Sector } from "@/utils/type";
 import { cn } from "@/lib/utils";
 import { BrowserFrame, Close, Container, PageHeader, ProjectMeta, Record, Reveal } from "@/components/site";
 
-const sectors: Sector[] = ["Trading & fintech", "Prop firms", "AI products", "Business platforms"];
+const sectors: Sector[] = ["AI products", "SaaS & custom software", "Trading & fintech", "Prop firms"];
 
 const slug = (s: string) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-");
 
@@ -62,7 +62,7 @@ const Portfolio = () => {
     <main>
       <PageHeader
         title="Products we built, live in production."
-        lead="A selection of our work across trading, prop firms, AI and business software. Most are live; a few run privately for the clients who own them."
+        lead="A selection of our work across AI, SaaS, custom software, trading and prop firms. Most are live; a few run privately for the clients who own them."
       />
 
       <section className="border-t border-ink-line pb-24 pt-10 md:pb-32 md:pt-12">

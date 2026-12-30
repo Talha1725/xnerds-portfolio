@@ -13,7 +13,7 @@ const sectorService: Record<Sector, { name: string; id: string }> = {
   "Trading & fintech": { name: "Trading systems & automation", id: "trading-systems-and-automation" },
   "Prop firms": { name: "Prop firm & brokerage platforms", id: "trading-systems-and-automation" },
   "AI products": { name: "AI & data", id: "ai-and-data" },
-  "Business platforms": { name: "Custom software", id: "custom-software" },
+  "SaaS & custom software": { name: "Custom software", id: "custom-software" },
 };
 
 const h2 = "text-[clamp(1.6rem,2.6vw,2.25rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-fg";

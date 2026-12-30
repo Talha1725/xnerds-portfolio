@@ -29,7 +29,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "NestJS", "PostgreSQL", "Redis", "BullMQ", "Sumsub"],
     category: "Investment platform",
     url: "https://openreal.io/",
-    sector: "Trading & fintech",
+    sector: "SaaS & custom software",
   },
   {
     title: "BudSignal",
@@ -112,7 +112,7 @@ export const projects: Project[] = [
     tags: ["React", "Express", "Prisma", "PostgreSQL", "Contabo API"],
     category: "Hosting platform",
     url: "https://nexcorevps.com/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "SmartBite",
@@ -121,7 +121,7 @@ export const projects: Project[] = [
     tags: ["React", "Supabase", "RTL", "AI"],
     category: "Nutrition platform",
     url: "https://smartbite-jade.vercel.app/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "AI Voice Assistant",
@@ -158,7 +158,7 @@ export const projects: Project[] = [
     tags: ["Web3", "Gaming", "NFT marketplace", "React"],
     category: "Web3 game website",
     url: "https://www.antaragame.io/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "NewBieTrade AI",
@@ -176,7 +176,7 @@ export const projects: Project[] = [
     tags: ["React", "tRPC", "Python", "LightGBM", "Supabase", "Stripe"],
     category: "Wealth-management SaaS",
     url: "https://cockpit.traderk-ai.com/",
-    sector: "Trading & fintech",
+    sector: "AI products",
   },
   {
     title: "Forex Trade Automation",
@@ -210,7 +210,7 @@ export const projects: Project[] = [
     tags: ["NestJS", "Prisma", "PostgreSQL", "Socket.IO", "OpenAI"],
     category: "Sales CRM",
     url: "https://crm.fxee.ai/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "TrainHub",
@@ -218,7 +218,7 @@ export const projects: Project[] = [
     tags: ["React", "FastAPI", "PostgreSQL", "React Native"],
     category: "Fitness platform",
     url: "https://trainhub.app/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "Headwater Production",
@@ -226,7 +226,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "PostgreSQL", "Stripe", "Google Calendar"],
     category: "Agency client portal",
     url: "https://app.headwaterpro.com/",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "Fxutopia",
@@ -268,7 +268,7 @@ export const projects: Project[] = [
     tags: ["React", "NestJS", "PostgreSQL", "Vertex AI"],
     category: "Healthcare platform",
     url: "",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   },
   {
     title: "Quran AI",
@@ -285,12 +285,12 @@ export const projects: Project[] = [
     tags: ["POS System", "FBR Compliant", "Inventory"],
     category: "Mobile app",
     url: "",
-    sector: "Business platforms",
+    sector: "SaaS & custom software",
   }
 ];
 
-/** The six showcase projects, in order: the homepage work section and the top of the Portfolio page. */
-export const showcaseTitles = ["URFX", "BlueRock Markets", "TradeMate", "Cockpit", "OpenReal", "BudSignal"];
+/** The six showcase projects, in order (AI, SaaS and custom software lead; one trading platform closes the set): the homepage work section and the top of the Portfolio page. */
+export const showcaseTitles = ["AdGPT", "OpenReal", "SmartBite", "Cockpit", "NexCore VPS", "BlueRock Markets"];
 export const showcase: Project[] = showcaseTitles.map((t) => {
   const p = projects.find((x) => x.title === t);
   if (!p) throw new Error(`showcase: unknown project ${t}`);
@@ -299,11 +299,18 @@ export const showcase: Project[] = showcaseTitles.map((t) => {
 
 /** Order of the "More projects" grid on the Portfolio page; anything not listed follows in data order. */
 export const moreProjectsOrder = [
-  "NexCore VPS",
-  "PropFirm Labs",
+  "AI Voice Assistant",
+  "LeadSync CRM",
+  "TrainHub",
+  "Headwater Production",
+  "LV8",
+  "Quran AI",
+  "URFX",
+  "TradeMate",
+  "BudSignal",
   "FXEE",
+  "PropFirm Labs",
   "Sentinel",
-  "AdGPT",
   "Forex Trade Automation",
   "Chart Guardian",
   "Calvoro Funding",
@@ -336,7 +343,7 @@ export const timeline: TimelineItem[] = [
   {
     year: "2024",
     title: "Growth",
-    description: "Grew our client base and portfolio across trading, AI and business software.",
+    description: "Grew our client base and portfolio across AI, SaaS, custom software and trading.",
   },
   {
     year: "2025",

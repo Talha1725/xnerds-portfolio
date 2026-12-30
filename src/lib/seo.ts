@@ -20,22 +20,22 @@ export type PageMeta = {
 export const pages: Record<string, PageMeta> = {
   "/": {
     path: "/",
-    title: "xNerds — Custom Software, SaaS & AI Development Company",
+    title: "AI, SaaS & Custom Software Development Company | xNerds",
     description:
-      "xNerds is a software development company building custom web applications, SaaS platforms, AI products and trading systems for startups and businesses. 70+ projects shipped.",
+      "xNerds builds AI products, SaaS platforms and custom software for startups and businesses, with deep fintech and trading experience. 70+ projects shipped.",
   },
   "/services": {
     path: "/services",
-    title: "Software Development Services: Web, SaaS, AI & Trading | xNerds",
+    title: "AI, SaaS & Custom Software Development Services | xNerds",
     description:
-      "Custom web application and API development, SaaS platforms, mobile apps, AI assistants, trading systems and MetaTrader EAs, cloud and DevOps, and staff augmentation.",
+      "AI assistants and machine learning, SaaS development, custom web and mobile apps, CRM and enterprise systems, cloud and DevOps, and trading software.",
     crumbs: [{ name: "Services", path: "/services" }],
   },
   "/portfolio": {
     path: "/portfolio",
-    title: "Software Development Portfolio — Trading, SaaS & AI Projects | xNerds",
+    title: "Software Portfolio — AI, SaaS & Custom Software Projects | xNerds",
     description:
-      "Prop firm platforms, brokerages, trading terminals, AI products and SaaS that xNerds has designed, built and shipped to production, with screenshots and live links.",
+      "AI products, SaaS platforms, custom business software and trading systems designed and built by xNerds, with screenshots, case studies and live links.",
     crumbs: [{ name: "Portfolio", path: "/portfolio" }],
   },
   "/about": {

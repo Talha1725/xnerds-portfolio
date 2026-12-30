@@ -24,15 +24,21 @@ const byTitle = (t: string) => projects.find((p) => p.title === t)!;
 /* ---------- project marquee ---------- */
 
 const marqueeProjects = [
-  "BudSignal",
-  "BlueRock Markets",
-  "PropFirm Labs",
-  "FXEE",
-  "NexCore VPS",
+  "AdGPT",
   "SmartBite",
-  "Bitlenz",
-  "URFX",
+  "OpenReal",
+  "LeadSync CRM",
+  "BlueRock Markets",
   "TrainHub",
+  "LV8",
+  "NexCore VPS",
+  "FXEE",
+  "Headwater Production",
+  "Quran AI",
+  "URFX",
+  "Bitlenz",
+  "BudSignal",
+  "PropFirm Labs",
   "TradeMate",
 ].map(byTitle);
 
@@ -105,9 +111,9 @@ function ProjectMarquee() {
 /* ---------- hero ---------- */
 
 const mosaic = [
-  { project: byTitle("NexCore VPS"), pos: "left-0 top-[4%] w-[60%]", d: 380 },
-  { project: byTitle("URFX"), pos: "right-0 top-0 w-[56%]", d: 480 },
-  { project: byTitle("FXEE"), pos: "left-[16%] top-[40%] w-[70%]", d: 600 },
+  { project: byTitle("OpenReal"), pos: "left-0 top-[4%] w-[60%]", d: 380 },
+  { project: byTitle("SmartBite"), pos: "right-0 top-0 w-[56%]", d: 480 },
+  { project: byTitle("AdGPT"), pos: "left-[16%] top-[40%] w-[70%]", d: 600 },
 ];
 
 function HeroMosaic() {
@@ -188,21 +194,21 @@ function Hero() {
             className="load-rise text-[clamp(2.6rem,4.9vw,4.3rem)] font-semibold leading-[0.98] tracking-[-0.04em] text-fg [text-wrap:balance] lg:[text-wrap:wrap]"
             style={delay(0)}
           >
-            <span className="lg:whitespace-nowrap">Product engineering</span>{" "}
+            <span className="lg:whitespace-nowrap">AI, SaaS and custom</span>{" "}
             <br className="hidden lg:block" />
-            <span className="lg:whitespace-nowrap">for ambitious founders.</span>
+            <span className="lg:whitespace-nowrap">software that ships.</span>
           </h1>
           <p
             className="load-in mt-7 max-w-[34rem] text-[clamp(1.1rem,1.5vw,1.3rem)] font-medium leading-snug tracking-[-0.01em] text-fg"
             style={delay(100)}
           >
-            Deepest in trading and fintech: prop firms, brokerages, trading terminals and MetaTrader EAs.
+            AI products, SaaS platforms and the custom software your business runs on, built end to end.
           </p>
           <p
             className="load-in mt-4 max-w-[34rem] text-[clamp(1.05rem,1.4vw,1.2rem)] leading-relaxed text-fg-muted"
             style={delay(160)}
           >
-            xNerds is a software development company: a senior engineering team that designs, builds and scales web, mobile and AI products, with{" "}
+            xNerds is a software development company: a senior engineering team that designs, builds and scales web, mobile and AI products, with deep trading and fintech experience and{" "}
             <span className="whitespace-nowrap text-fg">70+ projects</span> shipped since 2023.
           </p>
           <div className="load-in mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center" style={delay(220)}>
